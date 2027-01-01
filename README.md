@@ -12,8 +12,8 @@
   <a href="https://github.com/Philo25Waheed">
     <img src="https://img.shields.io/badge/GitHub-Philo25Waheed-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   </a>
-  <a href="https://github.com/Philo25Waheed/Philopateer-Waheed-Portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-View%20Repo-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <a href="https://philo25waheed.github.io/Philopateer-Waheed-Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Live%20Site-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
 </p>
 
@@ -84,6 +84,9 @@
 | **[Smart Project Task Management](https://github.com/Philo25Waheed/Smart-Project-Task-Management)** | C# · ASP.NET Core · UML | Full-stack task management system with complete UML design artifacts & Jira docs | [Repo](https://github.com/Philo25Waheed/Smart-Project-Task-Management) |
 | **[ERP System](https://github.com/Philo25Waheed/ERP_System)** | Laravel 12 · PHP · MySQL | Business ERP & e-commerce suite (inventory, sales, accounting, HR, reporting) | [Repo](https://github.com/Philo25Waheed/ERP_System) |
 | **[AI Search & Game Agents](https://github.com/Philo25Waheed/AI-Search-and-Game-Agents)** | Python · Jupyter · Pytest | Maze search (BFS/A*), Chess with Minimax AI & GUI, and Pacman AI benchmarks | [Repo](https://github.com/Philo25Waheed/AI-Search-and-Game-Agents) |
+| **[BLACKSITE: FALLEN](https://github.com/Philo25Waheed/BLACKSITE-FALLEN)** | Python 3 · Pygame-ce | 2D tactical action, run & gun, and stealth shooter with 5 weapons & campaign | [Repo](https://github.com/Philo25Waheed/BLACKSITE-FALLEN) |
+| **[Connect Four Ultimate](https://github.com/Philo25Waheed/Connect-Four-Ultimate)** | Python · Pygame | Enhanced Connect Four game with AI, tournament mode & custom audio | [Repo](https://github.com/Philo25Waheed/Connect-Four-Ultimate) |
+| **[Orbit Defender & Pulse Shift](https://github.com/Philo25Waheed/Orbit-Defender)** | Python · Pygame | Two modular arcade games with custom SFX, screenshots & project reports | [Repo](https://github.com/Philo25Waheed/Orbit-Defender) |
 
 ---
 
