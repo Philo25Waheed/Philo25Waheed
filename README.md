@@ -75,12 +75,15 @@
 
 | Project | Stack | Description | Links |
 | :--- | :--- | :--- | :--- |
+| **[CleanArch E-Commerce](https://github.com/Philo25Waheed/CleanArch-Ecommerce)** | C# · ASP.NET Core 8 · EF Core · SQL Server | Production-ready E-Commerce platform with Clean Architecture, Identity & xUnit tests | [Repo](https://github.com/Philo25Waheed/CleanArch-Ecommerce) |
 | **[FoodBridge](https://github.com/Philo25Waheed/Food-Bridge_DEPI-Project)** | C# · .NET 10 · EF Core · Clean Architecture | Food surplus management & charity redistribution platform (DEPI Project) | [Repo](https://github.com/Philo25Waheed/Food-Bridge_DEPI-Project) |
 | **[St. Timothy Bible School](https://github.com/Philo25Waheed/St-Timothy-Bible-School)** | Laravel · PHP · MySQL · JS | Full-stack Bible school management & e-learning platform | [Live](https://bible-school.gt.tc/) · [Repo](https://github.com/Philo25Waheed/St-Timothy-Bible-School) |
-| **[Deacons School System](https://github.com/Philo25Waheed/Deacons-School-System)** | Laravel · PHP · MySQL | Multi-role school administration & attendance management system | [Live](https://deacons-school-system.vercel.app) · [Repo](https://github.com/Philo25Waheed/Deacons-School-System) |
+| **[Deacons School System](https://github.com/Philo25Waheed/Deacons-School-System)** | Laravel 10 · PHP · MySQL · Capacitor | Multi-role school administration platform with Android app & real-time push notifications | [Live](https://deacons-school-system.vercel.app) · [Repo](https://github.com/Philo25Waheed/Deacons-School-System) |
 | **[PC Builder](https://github.com/Philo25Waheed/PC-Builder)** | Laravel 12 · PHP · MySQL | Custom PC building & e-commerce platform with compatibility checks & FPS estimates | [Repo](https://github.com/Philo25Waheed/PC-Builder) |
-| **[GovBalance](https://github.com/Philo25Waheed/GovBalance)** | C# · .NET · SQL | Government services & regional equality monitoring platform | [Repo](https://github.com/Philo25Waheed/GovBalance) |
+| **[GovBalance](https://github.com/Philo25Waheed/GovBalance)** | C# · .NET · SQL · ERPNext | Government services & regional equality monitoring ([C#](https://github.com/Philo25Waheed/GovBalance) · [ERPNext](https://github.com/Philo25Waheed/GovBalance-ERPNext)) | [Repo](https://github.com/Philo25Waheed/GovBalance) |
+| **[Smart Project Task Management](https://github.com/Philo25Waheed/Smart-Project-Task-Management)** | C# · ASP.NET Core · UML | Full-stack task management system with complete UML design artifacts & Jira docs | [Repo](https://github.com/Philo25Waheed/Smart-Project-Task-Management) |
 | **[ERP System](https://github.com/Philo25Waheed/ERP_System)** | Laravel 12 · PHP · MySQL | Business ERP & e-commerce suite (inventory, sales, accounting, HR, reporting) | [Repo](https://github.com/Philo25Waheed/ERP_System) |
+| **[AI Search & Game Agents](https://github.com/Philo25Waheed/AI-Search-and-Game-Agents)** | Python · Jupyter · Pytest | Maze search (BFS/A*), Chess with Minimax AI & GUI, and Pacman AI benchmarks | [Repo](https://github.com/Philo25Waheed/AI-Search-and-Game-Agents) |
 
 ---
 
